@@ -1,0 +1,966 @@
+[
+ {
+  "id": "kieu-0007",
+  "code": "KK-01",
+  "title": "Lần giở trang sách cũ",
+  "categories": [
+   "hoc-tap",
+   "cuoc-song",
+   "phat-trien"
+  ],
+  "poem": [
+   "Cảo thơm lần giở trước đèn,",
+   "Phong tình có lục còn truyền sử xanh."
+  ],
+  "startLine": 7,
+  "endLine": 8,
+  "literaryContext": "Phần mở đầu: người kể chuyện giới thiệu rằng câu chuyện sắp kể được lấy từ sách xưa.",
+  "literaryMeaning": "Bên ngọn đèn, người đọc mở cuốn sách thơm và gặp một chuyện tình còn được truyền lại.",
+  "reflection": {
+   "hoc-tap": "Bạn có thể suy ngẫm về niềm vui khi đọc chậm và đọc kỹ một điều gì đó.",
+   "cuoc-song": "Câu thơ gợi nhắc rằng chuyện của người đi trước có thể soi vào hôm nay.",
+   "phat-trien": "Một góc nhìn đáng cân nhắc: dành một khoảng yên tĩnh cho riêng mình cũng là cách lớn lên."
+  },
+  "suggestion": "Dành mười lăm phút đọc một vài trang sách mà không xem điện thoại.",
+  "source": "Bản chép số github.com/duyet/truyenkieu (lấy chữ và số câu); khớp chữ (không xét dấu câu, hoa thường) với 4 bản chép số khác. Chưa đối chiếu với bản in.",
+  "verificationStatus": "doi-chieu-so"
+ },
+ {
+  "id": "kieu-0041",
+  "code": "KK-02",
+  "title": "Cỏ non ngày xuân",
+  "categories": [
+   "hoc-tap",
+   "cuoc-song",
+   "phat-trien"
+  ],
+  "poem": [
+   "Cỏ non xanh tận chân trời,",
+   "Cành lê trắng điểm một vài bông hoa."
+  ],
+  "startLine": 41,
+  "endLine": 42,
+  "literaryContext": "Chị em Thúy Kiều đi chơi xuân trong tiết Thanh minh.",
+  "literaryMeaning": "Bức tranh mùa xuân: cỏ xanh trải đến chân trời, trên cành lê điểm vài bông trắng.",
+  "reflection": {
+   "hoc-tap": "Câu thơ gợi nhắc rằng quan sát tinh tế là khởi đầu của việc học và viết.",
+   "cuoc-song": "Bạn có thể suy ngẫm về những vẻ đẹp bình thường quanh mình mà ta hay lướt qua.",
+   "phat-trien": "Một góc nhìn đáng cân nhắc: chỉ vài nét chấm phá cũng đủ, không cần làm mọi thứ thật cầu kỳ."
+  },
+  "suggestion": "Ra ngoài vài phút và ghi lại ba điều bạn nhìn thấy.",
+  "source": "Bản chép số github.com/duyet/truyenkieu (lấy chữ và số câu); khớp chữ (không xét dấu câu, hoa thường) với 4 bản chép số khác. Chưa đối chiếu với bản in.",
+  "verificationStatus": "doi-chieu-so"
+ },
+ {
+  "id": "kieu-0163",
+  "code": "KK-03",
+  "title": "Buổi đầu gặp gỡ",
+  "categories": [
+   "tinh-cam",
+   "tinh-ban"
+  ],
+  "poem": [
+   "Người quốc sắc, kẻ thiên tài,",
+   "Tình trong như đã, mặt ngoài còn e."
+  ],
+  "startLine": 163,
+  "endLine": 164,
+  "literaryContext": "Thúy Kiều và Kim Trọng gặp nhau lần đầu trong buổi du xuân.",
+  "literaryMeaning": "Hai người tài sắc đã có cảm tình nhưng bề ngoài vẫn giữ ý, ngại ngùng.",
+  "reflection": {
+   "tinh-cam": "Câu thơ gợi nhắc về những cảm xúc chưa nói thành lời. Bạn không cần vội đặt tên cho chúng.",
+   "tinh-ban": "Bạn có thể suy ngẫm: có ai bạn muốn làm quen nhưng còn e ngại?"
+  },
+  "suggestion": "Bắt đầu bằng một lời chào hoặc một câu hỏi thăm chân thành, và tôn trọng phản ứng của người kia.",
+  "source": "Bản chép số github.com/duyet/truyenkieu (lấy chữ và số câu); khớp chữ (không xét dấu câu, hoa thường) với 4 bản chép số khác. Chưa đối chiếu với bản in.",
+  "verificationStatus": "doi-chieu-so"
+ },
+ {
+  "id": "kieu-0179",
+  "code": "KK-04",
+  "title": "Một đời người, một cuộc gặp",
+  "categories": [
+   "tinh-cam",
+   "cuoc-song",
+   "phat-trien"
+  ],
+  "poem": [
+   "Người mà đến thế thì thôi,",
+   "Đời phồn hoa cũng là đời bỏ đi!",
+   "Người đâu gặp gỡ làm chi,",
+   "Trăm năm biết có duyên gì hay không?"
+  ],
+  "startLine": 179,
+  "endLine": 182,
+  "literaryContext": "Đêm sau buổi du xuân, Kiều một mình nghĩ về Đạm Tiên bạc mệnh và về chàng Kim mới gặp.",
+  "literaryMeaning": "Kiều thương cho kiếp người như Đạm Tiên, rồi tự hỏi cuộc gặp gỡ vừa qua có nên duyên gì không.",
+  "reflection": {
+   "tinh-cam": "Một góc nhìn đáng cân nhắc: chưa biết câu trả lời cũng là điều bình thường trong tình cảm.",
+   "cuoc-song": "Câu thơ gợi nhắc rằng lo trước chuyện chưa đến dễ làm lòng nặng thêm.",
+   "phat-trien": "Bạn có thể suy ngẫm về cách mình đối diện với những câu hỏi còn bỏ ngỏ."
+  },
+  "suggestion": "Viết ra điều đang khiến bạn băn khoăn, rồi tách phần mình biết chắc khỏi phần mình đang đoán.",
+  "source": "Bản chép số github.com/duyet/truyenkieu (lấy chữ và số câu); khớp chữ (không xét dấu câu, hoa thường) với 4 bản chép số khác. Chưa đối chiếu với bản in.",
+  "verificationStatus": "doi-chieu-so"
+ },
+ {
+  "id": "kieu-0243",
+  "code": "KK-05",
+  "title": "Gỡ mối tơ lòng",
+  "categories": [
+   "tinh-cam",
+   "cuoc-song",
+   "phat-trien"
+  ],
+  "poem": [
+   "Cho hay là thói hữu tình,",
+   "Đố ai gỡ mối tơ mành cho xong."
+  ],
+  "startLine": 243,
+  "endLine": 244,
+  "literaryContext": "Sau đêm Kiều trằn trọc, người kể chuyện bình luận về sự vương vấn của người đa cảm, rồi chuyển sang chàng Kim.",
+  "literaryMeaning": "Người sống tình cảm khó dứt khỏi những vương vấn, như mối tơ rối khó gỡ.",
+  "reflection": {
+   "tinh-cam": "Câu thơ gợi nhắc rằng rung động là điều rất người, không có gì phải xấu hổ.",
+   "cuoc-song": "Bạn có thể suy ngẫm: điều gì đang chiếm nhiều chỗ trong tâm trí mình?",
+   "phat-trien": "Một góc nhìn đáng cân nhắc: hiểu cảm xúc của mình quan trọng hơn ép nó biến mất."
+  },
+  "suggestion": "Trò chuyện với một người bạn tin cậy, hoặc viết vài dòng nhật ký.",
+  "source": "Bản chép số github.com/duyet/truyenkieu (lấy chữ và số câu); khớp chữ (không xét dấu câu, hoa thường) với 4 bản chép số khác. Chưa đối chiếu với bản in.",
+  "verificationStatus": "doi-chieu-so"
+ },
+ {
+  "id": "kieu-0247",
+  "code": "KK-06",
+  "title": "Ngày dài nhớ mong",
+  "categories": [
+   "tinh-cam",
+   "tinh-ban"
+  ],
+  "poem": [
+   "Sầu đong càng lắc càng đầy,",
+   "Ba thu dồn lại một ngày dài ghê."
+  ],
+  "startLine": 247,
+  "endLine": 248,
+  "literaryContext": "Kim Trọng tương tư Thúy Kiều sau lần gặp đầu.",
+  "literaryMeaning": "Nỗi nhớ ngày một đầy, khiến một ngày dài tựa ba năm.",
+  "reflection": {
+   "tinh-cam": "Bạn có thể suy ngẫm về nỗi nhớ và cách chăm sóc bản thân khi đang mong một người.",
+   "tinh-ban": "Câu thơ gợi nhắc đến một người bạn lâu chưa gặp."
+  },
+  "suggestion": "Giữ nhịp ăn, ngủ, học tập đều đặn, và nhắn một lời hỏi thăm nếu phù hợp.",
+  "source": "Bản chép số github.com/duyet/truyenkieu (lấy chữ và số câu); khớp chữ (không xét dấu câu, hoa thường) với 4 bản chép số khác. Chưa đối chiếu với bản in.",
+  "verificationStatus": "doi-chieu-so"
+ },
+ {
+  "id": "kieu-0257",
+  "code": "KK-07",
+  "title": "Duyên và nỗi băn khoăn",
+  "categories": [
+   "tinh-cam",
+   "cuoc-song"
+  ],
+  "poem": [
+   "Vì chăng duyên nợ ba sinh,",
+   "Thì chi đem thói khuynh thành trêu ngươi."
+  ],
+  "startLine": 257,
+  "endLine": 258,
+  "literaryContext": "Kim Trọng nhớ mong, tự hỏi vì sao mình gặp Kiều nếu không có duyên.",
+  "literaryMeaning": "Nếu không có duyên lâu dài thì cuộc gặp gỡ kia chỉ để làm khổ nhau sao.",
+  "reflection": {
+   "tinh-cam": "Một góc nhìn đáng cân nhắc: không phải cuộc gặp nào cũng cần một kết cục mới có giá trị.",
+   "cuoc-song": "Câu thơ gợi nhắc về những điều đến bất ngờ và để lại dư âm."
+  },
+  "suggestion": "Nghĩ về một cuộc gặp đã cho bạn điều tốt đẹp, dù nó ngắn ngủi.",
+  "source": "Bản chép số github.com/duyet/truyenkieu (lấy chữ và số câu); khớp chữ (không xét dấu câu, hoa thường) với 4 bản chép số khác. Chưa đối chiếu với bản in.",
+  "verificationStatus": "doi-chieu-so"
+ },
+ {
+  "id": "kieu-0341",
+  "code": "KK-08",
+  "title": "Lời ngỏ gắn bó",
+  "categories": [
+   "tinh-cam",
+   "tinh-ban",
+   "gia-dinh"
+  ],
+  "poem": [
+   "Chút chi gắn bó một hai,",
+   "Cho đành rồi sẽ liệu bài mối manh."
+  ],
+  "startLine": 341,
+  "endLine": 342,
+  "literaryContext": "Kim Trọng bày tỏ với Kiều, mong được một lời hẹn ước để tính chuyện mai mối.",
+  "literaryMeaning": "Chàng xin một chút gắn kết, rồi sẽ liệu chuyện cưới hỏi đàng hoàng.",
+  "reflection": {
+   "tinh-cam": "Câu thơ gợi nhắc rằng sự nghiêm túc thể hiện ở việc làm đúng mực, không chỉ ở lời nói.",
+   "tinh-ban": "Bạn có thể suy ngẫm về giá trị của một lời hứa nhỏ được giữ đúng.",
+   "gia-dinh": "Một góc nhìn đáng cân nhắc: chuyện quan trọng nên có người thân cùng biết."
+  },
+  "suggestion": "Chỉ hứa điều bạn làm được, và nói rõ khi nào bạn sẽ làm.",
+  "source": "Bản chép số github.com/duyet/truyenkieu (lấy chữ và số câu); khớp chữ (không xét dấu câu, hoa thường) với 4 bản chép số khác. Chưa đối chiếu với bản in.",
+  "verificationStatus": "doi-chieu-so"
+ },
+ {
+  "id": "kieu-0411",
+  "code": "KK-09",
+  "title": "Nỗi lo phận mỏng",
+  "categories": [
+   "tinh-cam",
+   "cuoc-song",
+   "phat-trien"
+  ],
+  "poem": [
+   "Nghĩ mình phận mỏng cánh chuồn,",
+   "Khuôn xanh biết có vuông tròn mà hay?"
+  ],
+  "startLine": 411,
+  "endLine": 412,
+  "literaryContext": "Trong buổi gặp ở thư phòng Kim Trọng, Kiều thổ lộ nỗi lo về số phận mình.",
+  "literaryMeaning": "Kiều thấy phận mình mong manh như cánh chuồn, không biết mọi chuyện có trọn vẹn không.",
+  "reflection": {
+   "tinh-cam": "Bạn có thể suy ngẫm: nói thật về nỗi lo cũng là một cách tin cậy nhau.",
+   "cuoc-song": "Câu thơ gợi nhắc rằng ai cũng có lúc thấy mình nhỏ bé trước điều chưa biết.",
+   "phat-trien": "Một góc nhìn đáng cân nhắc: nỗi lo là cảm giác, chưa phải là sự thật."
+  },
+  "suggestion": "Chọn một nỗi lo và ghi một việc nhỏ bạn có thể làm với nó.",
+  "source": "Bản chép số github.com/duyet/truyenkieu (lấy chữ và số câu); khớp chữ (không xét dấu câu, hoa thường) với 4 bản chép số khác. Chưa đối chiếu với bản in.",
+  "verificationStatus": "doi-chieu-so"
+ },
+ {
+  "id": "kieu-0425",
+  "code": "KK-10",
+  "title": "Ngày vui qua nhanh",
+  "categories": [
+   "hoc-tap",
+   "tinh-ban",
+   "gia-dinh",
+   "cuoc-song"
+  ],
+  "poem": [
+   "Ngày vui ngắn chẳng đầy gang,",
+   "Trông ra ác đã ngậm gương non đoài."
+  ],
+  "startLine": 425,
+  "endLine": 426,
+  "literaryContext": "Kiều ở bên Kim Trọng, chợt thấy trời đã về chiều.",
+  "literaryMeaning": "Khi vui, thời gian trôi rất nhanh; thoáng chốc mặt trời đã lặn.",
+  "reflection": {
+   "hoc-tap": "Câu thơ gợi nhắc về việc sắp xếp thời gian học và chơi.",
+   "tinh-ban": "Bạn có thể suy ngẫm về những buổi bên bạn bè đáng trân trọng.",
+   "gia-dinh": "Một góc nhìn đáng cân nhắc: bữa cơm chung hôm nay rồi cũng thành kỷ niệm.",
+   "cuoc-song": "Câu thơ gợi nhắc hãy có mặt trọn vẹn trong khoảnh khắc đang có."
+  },
+  "suggestion": "Cất điện thoại trong một bữa ăn hoặc một cuộc trò chuyện hôm nay.",
+  "source": "Bản chép số github.com/duyet/truyenkieu (lấy chữ và số câu); khớp chữ (không xét dấu câu, hoa thường) với 4 bản chép số khác. Chưa đối chiếu với bản in.",
+  "verificationStatus": "doi-chieu-so"
+ },
+ {
+  "id": "kieu-0545",
+  "code": "KK-11",
+  "title": "Giữ gìn khi xa cách",
+  "categories": [
+   "tinh-cam",
+   "tinh-ban",
+   "gia-dinh"
+  ],
+  "poem": [
+   "Gìn vàng giữ ngọc cho hay,",
+   "Cho đành lòng kẻ chân mây cuối trời."
+  ],
+  "startLine": 545,
+  "endLine": 546,
+  "literaryContext": "Kim Trọng phải về Liêu Dương hộ tang chú, dặn dò Kiều trước lúc chia tay.",
+  "literaryMeaning": "Chàng mong nàng giữ gìn bản thân để người đi xa được yên lòng.",
+  "reflection": {
+   "tinh-cam": "Câu thơ gợi nhắc rằng quan tâm là mong người kia sống tốt cả khi không ở cạnh.",
+   "tinh-ban": "Bạn có thể suy ngẫm: khi xa bạn bè, điều gì giúp giữ liên lạc?",
+   "gia-dinh": "Một góc nhìn đáng cân nhắc: chăm sóc mình cũng là để người thân bớt lo."
+  },
+  "suggestion": "Làm một việc chăm sóc bản thân và hỏi thăm một người ở xa.",
+  "source": "Bản chép số github.com/duyet/truyenkieu (lấy chữ và số câu); khớp chữ (không xét dấu câu, hoa thường) với 4 bản chép số khác. Chưa đối chiếu với bản in.",
+  "verificationStatus": "doi-chieu-so"
+ },
+ {
+  "id": "kieu-0557",
+  "code": "KK-12",
+  "title": "Lời nhớ còn dài",
+  "categories": [
+   "tinh-cam",
+   "tinh-ban"
+  ],
+  "poem": [
+   "Còn non còn nước còn dài,",
+   "Còn về còn nhớ đến người hôm nay!"
+  ],
+  "startLine": 557,
+  "endLine": 558,
+  "literaryContext": "Kiều đáp lời Kim Trọng lúc chia tay.",
+  "literaryMeaning": "Non nước còn lâu dài thì lòng còn nhớ đến người hôm nay.",
+  "reflection": {
+   "tinh-cam": "Một góc nhìn đáng cân nhắc: sự chung thủy được vun đắp bằng những điều nhỏ, đều đặn.",
+   "tinh-ban": "Câu thơ gợi nhắc về tình bạn vẫn còn dù mỗi người một nơi."
+  },
+  "suggestion": "Viết một lời cảm ơn gửi người đã để lại dấu ấn đẹp trong bạn.",
+  "source": "Bản chép số github.com/duyet/truyenkieu (lấy chữ và số câu); khớp chữ (không xét dấu câu, hoa thường) với 4 bản chép số khác. Chưa đối chiếu với bản in.",
+  "verificationStatus": "doi-chieu-so"
+ },
+ {
+  "id": "kieu-0601",
+  "code": "KK-13",
+  "title": "Giữa tình và hiếu",
+  "categories": [
+   "gia-dinh",
+   "cong-viec",
+   "cuoc-song"
+  ],
+  "poem": [
+   "Duyên hội ngộ, đức cù lao,",
+   "Bên tình bên hiếu, bên nào nặng hơn?",
+   "Để lời thệ hải minh sơn,",
+   "Làm con trước phải đền ơn sinh thành."
+  ],
+  "startLine": 601,
+  "endLine": 604,
+  "literaryContext": "Gia đình gặp tai biến, cha và em bị bắt; Kiều phải lựa chọn giữa lời thề với Kim Trọng và chữ hiếu.",
+  "literaryMeaning": "Kiều cân nhắc hai điều đều quý và quyết định đặt ơn sinh thành lên trước.",
+  "reflection": {
+   "gia-dinh": "Câu thơ gợi nhắc về lòng biết ơn cha mẹ. Ngày nay, khó khăn của gia đình nên được cả nhà và người có trách nhiệm cùng lo, không phải một người gánh.",
+   "cong-viec": "Bạn có thể suy ngẫm: khi hai việc đều quan trọng, việc nào không thể trì hoãn?",
+   "cuoc-song": "Một góc nhìn đáng cân nhắc: lựa chọn khó thường có phần phải tiếc nuối."
+  },
+  "suggestion": "Nếu đang khó chọn, hãy viết được và mất của mỗi hướng và hỏi ý một người lớn tin cậy.",
+  "source": "Bản chép số github.com/duyet/truyenkieu (lấy chữ và số câu); khớp chữ (không xét dấu câu, hoa thường) với 4 bản chép số khác. Chưa đối chiếu với bản in.",
+  "verificationStatus": "doi-chieu-so"
+ },
+ {
+  "id": "kieu-1039",
+  "code": "KK-14",
+  "title": "Nhớ người nơi góc bể",
+  "categories": [
+   "tinh-cam",
+   "cuoc-song"
+  ],
+  "poem": [
+   "Tưởng người dưới nguyệt chén đồng,",
+   "Tin sương luống những rày trông mai chờ.",
+   "Bên trời góc bể bơ vơ,",
+   "Tấm son gột rửa bao giờ cho phai."
+  ],
+  "startLine": 1039,
+  "endLine": 1042,
+  "literaryContext": "Ở lầu Ngưng Bích, Kiều một mình nhớ đến Kim Trọng.",
+  "literaryMeaning": "Kiều hình dung người yêu đang trông đợi tin mình, còn mình bơ vơ nơi xa mà tấm lòng son vẫn không phai.",
+  "reflection": {
+   "tinh-cam": "Câu thơ gợi nhắc về nỗi nhớ và sự day dứt khi không thể nói rõ với người mình thương.",
+   "cuoc-song": "Bạn có thể suy ngẫm về cảm giác cô đơn và ai là người bạn có thể tìm đến."
+  },
+  "suggestion": "Nếu thấy cô đơn, hãy chủ động nói chuyện với một người bạn tin cậy.",
+  "source": "Bản chép số github.com/duyet/truyenkieu (lấy chữ và số câu); khớp chữ (không xét dấu câu, hoa thường) với 4 bản chép số khác. Chưa đối chiếu với bản in.",
+  "verificationStatus": "doi-chieu-so"
+ },
+ {
+  "id": "kieu-1043",
+  "code": "KK-15",
+  "title": "Nghĩ về cha mẹ",
+  "categories": [
+   "gia-dinh",
+   "phat-trien"
+  ],
+  "poem": [
+   "Xót người tựa cửa hôm mai,",
+   "Quạt nồng ấp lạnh, những ai đó giờ?",
+   "Sân Lai cách mấy nắng mưa,",
+   "Có khi gốc tử đã vừa người ôm?"
+  ],
+  "startLine": 1043,
+  "endLine": 1046,
+  "literaryContext": "Ở lầu Ngưng Bích, Kiều xót xa nghĩ đến cha mẹ đang tựa cửa ngóng con.",
+  "literaryMeaning": "Nàng lo không còn ai chăm sóc cha mẹ lúc nóng lạnh, khi ông bà ngày một già.",
+  "reflection": {
+   "gia-dinh": "Câu thơ gợi nhắc rằng quan tâm cha mẹ nằm ở những việc rất cụ thể hằng ngày.",
+   "phat-trien": "Bạn có thể suy ngẫm: ngay lúc khó khăn, nghĩ cho người khác cũng cho ta thêm nghị lực."
+  },
+  "suggestion": "Làm một việc nhà mà không đợi ai nhắc.",
+  "source": "Bản chép số github.com/duyet/truyenkieu (lấy chữ và số câu); khớp chữ (không xét dấu câu, hoa thường) với 4 bản chép số khác. Chưa đối chiếu với bản in.",
+  "verificationStatus": "doi-chieu-so"
+ },
+ {
+  "id": "kieu-1047",
+  "code": "KK-16",
+  "title": "Buồn trông cửa bể",
+  "categories": [
+   "cuoc-song",
+   "phat-trien",
+   "hoc-tap"
+  ],
+  "poem": [
+   "Buồn trông cửa bể chiều hôm,",
+   "Thuyền ai thấp thoáng cánh buồm xa xa?",
+   "Buồn trông ngọn nước mới sa,",
+   "Hoa trôi man mác, biết là về đâu?"
+  ],
+  "startLine": 1047,
+  "endLine": 1050,
+  "literaryContext": "Đoạn tả cảnh ngụ tình nổi tiếng khi Kiều ở lầu Ngưng Bích.",
+  "literaryMeaning": "Cánh buồm xa và hoa trôi trên nước gợi nỗi nhớ quê và nỗi lo không biết đời mình về đâu.",
+  "reflection": {
+   "cuoc-song": "Câu thơ gợi nhắc rằng cảm giác chông chênh có thể đến với bất kỳ ai, và nó không kéo dài mãi.",
+   "phat-trien": "Bạn có thể suy ngẫm: lúc chưa rõ hướng đi, điều gì vẫn là chỗ tựa của mình?",
+   "hoc-tap": "Một góc nhìn đáng cân nhắc: đây là mẫu mực của bút pháp tả cảnh ngụ tình, đáng để phân tích từng hình ảnh."
+  },
+  "suggestion": "Gọi tên cảm xúc hiện tại của bạn và chia sẻ với một người lớn nếu nó kéo dài.",
+  "source": "Bản chép số github.com/duyet/truyenkieu (lấy chữ và số câu); khớp chữ (không xét dấu câu, hoa thường) với 4 bản chép số khác. Chưa đối chiếu với bản in.",
+  "verificationStatus": "doi-chieu-so"
+ },
+ {
+  "id": "kieu-1243",
+  "code": "KK-17",
+  "title": "Cảnh theo lòng người",
+  "categories": [
+   "cuoc-song",
+   "phat-trien",
+   "hoc-tap"
+  ],
+  "poem": [
+   "Cảnh nào cảnh chẳng đeo sầu,",
+   "Người buồn, cảnh có vui đâu bao giờ!"
+  ],
+  "startLine": 1243,
+  "endLine": 1244,
+  "literaryContext": "Những ngày Kiều sống buồn tủi ở lầu xanh.",
+  "literaryMeaning": "Khi lòng buồn thì nhìn cảnh nào cũng thấy buồn.",
+  "reflection": {
+   "cuoc-song": "Bạn có thể suy ngẫm: tâm trạng đang tô màu gì lên những điều quanh mình?",
+   "phat-trien": "Một góc nhìn đáng cân nhắc: nhận ra tâm trạng của mình giúp ta bớt vội kết luận.",
+   "hoc-tap": "Câu thơ gợi nhắc rằng khi quá mệt, bài nào cũng có vẻ khó hơn."
+  },
+  "suggestion": "Nghỉ ngắn, uống nước, vận động nhẹ rồi nhìn lại vấn đề.",
+  "source": "Bản chép số github.com/duyet/truyenkieu (lấy chữ và số câu); khớp chữ (không xét dấu câu, hoa thường) với 4 bản chép số khác. Chưa đối chiếu với bản in.",
+  "verificationStatus": "doi-chieu-so"
+ },
+ {
+  "id": "kieu-1247",
+  "code": "KK-18",
+  "title": "Vui gượng",
+  "categories": [
+   "tinh-ban",
+   "cuoc-song"
+  ],
+  "poem": [
+   "Vui là vui gượng kẻo mà,",
+   "Ai tri âm đó, mặn mà với ai?"
+  ],
+  "startLine": 1247,
+  "endLine": 1248,
+  "literaryContext": "Kiều phải tỏ ra vui vẻ trong cảnh sống không có người hiểu mình.",
+  "literaryMeaning": "Niềm vui miễn cưỡng không làm lòng nhẹ đi khi thiếu người tri âm.",
+  "reflection": {
+   "tinh-ban": "Câu thơ gợi nhắc giá trị của người bạn mà bên họ ta không cần gắng tỏ ra vui.",
+   "cuoc-song": "Bạn có thể suy ngẫm: lần gần nhất mình nói thật lòng mình là khi nào?"
+  },
+  "suggestion": "Nói thật với một người tin cậy rằng hôm nay bạn không ổn, nếu đúng là vậy.",
+  "source": "Bản chép số github.com/duyet/truyenkieu (lấy chữ và số câu); khớp chữ (không xét dấu câu, hoa thường) với 4 bản chép số khác. Chưa đối chiếu với bản in.",
+  "verificationStatus": "doi-chieu-so"
+ },
+ {
+  "id": "kieu-1331",
+  "code": "KK-19",
+  "title": "Tính chuyện lâu dài",
+  "categories": [
+   "tinh-cam",
+   "cong-viec",
+   "hoc-tap"
+  ],
+  "poem": [
+   "Trăm năm tính cuộc vuông tròn,",
+   "Phải dò cho đến ngọn nguồn lạch sông."
+  ],
+  "startLine": 1331,
+  "endLine": 1332,
+  "literaryContext": "Thúc Sinh bàn với Kiều chuyện gắn bó, muốn hiểu rõ lòng nhau trước khi quyết định.",
+  "literaryMeaning": "Chuyện trăm năm cần tìm hiểu đến tận gốc rễ rồi mới tính.",
+  "reflection": {
+   "tinh-cam": "Một góc nhìn đáng cân nhắc: tìm hiểu kỹ là tôn trọng cả hai.",
+   "cong-viec": "Câu thơ gợi nhắc hãy hỏi cho rõ trước khi nhận một việc lớn.",
+   "hoc-tap": "Bạn có thể suy ngẫm: mình đã hiểu gốc của vấn đề hay mới thuộc bề mặt?"
+  },
+  "suggestion": "Liệt kê ba điều bạn cần biết thêm trước khi quyết định.",
+  "source": "Bản chép số github.com/duyet/truyenkieu (lấy chữ và số câu); khớp chữ (không xét dấu câu, hoa thường) với 4 bản chép số khác. Chưa đối chiếu với bản in.",
+  "verificationStatus": "doi-chieu-so"
+ },
+ {
+  "id": "kieu-1381",
+  "code": "KK-20",
+  "title": "Sum họp một nhà",
+  "categories": [
+   "gia-dinh",
+   "tinh-cam"
+  ],
+  "poem": [
+   "Một nhà sum họp trúc mai,",
+   "Càng sâu nghĩa bể càng dài tình sông."
+  ],
+  "startLine": 1381,
+  "endLine": 1382,
+  "literaryContext": "Kiều và Thúc Sinh có quãng ngày sống êm ấm bên nhau.",
+  "literaryMeaning": "Ở gần nhau, tình nghĩa ngày càng sâu đậm.",
+  "reflection": {
+   "gia-dinh": "Câu thơ gợi nhắc rằng sự gắn bó lớn lên qua thời gian ở bên nhau.",
+   "tinh-cam": "Bạn có thể suy ngẫm: điều gì làm một mối quan hệ bền hơn mỗi ngày?"
+  },
+  "suggestion": "Rủ người thân cùng làm một việc đơn giản như nấu ăn hay dọn nhà.",
+  "source": "Bản chép số github.com/duyet/truyenkieu (lấy chữ và số câu); khớp chữ (không xét dấu câu, hoa thường) với 4 bản chép số khác. Chưa đối chiếu với bản in.",
+  "verificationStatus": "doi-chieu-so"
+ },
+ {
+  "id": "kieu-1517",
+  "code": "KK-21",
+  "title": "Chén rượu tiễn đưa",
+  "categories": [
+   "tinh-ban",
+   "tinh-cam",
+   "cong-viec"
+  ],
+  "poem": [
+   "Chén đưa nhớ bữa hôm nay,",
+   "Chén mừng xin đợi ngày này năm sau!"
+  ],
+  "startLine": 1517,
+  "endLine": 1518,
+  "literaryContext": "Kiều tiễn Thúc Sinh về thăm vợ cả.",
+  "literaryMeaning": "Chén đưa hôm nay còn nhớ, hai người hẹn ngày này năm sau lại mừng đoàn tụ.",
+  "reflection": {
+   "tinh-ban": "Câu thơ gợi nhắc hãy chia tay tử tế và hẹn một dịp gặp lại.",
+   "tinh-cam": "Một góc nhìn đáng cân nhắc: lời hẹn đẹp cần đi cùng sự thẳng thắn về khó khăn phía trước.",
+   "cong-viec": "Bạn có thể suy ngẫm về việc khép lại một chặng và đặt mốc cho chặng sau."
+  },
+  "suggestion": "Đặt một mốc cụ thể để gặp lại hoặc xem lại kế hoạch.",
+  "source": "Bản chép số github.com/duyet/truyenkieu (lấy chữ và số câu); khớp chữ (không xét dấu câu, hoa thường) với 4 bản chép số khác. Chưa đối chiếu với bản in.",
+  "verificationStatus": "doi-chieu-so"
+ },
+ {
+  "id": "kieu-1795",
+  "code": "KK-22",
+  "title": "Bốn mùa luân chuyển",
+  "categories": [
+   "cuoc-song",
+   "phat-trien",
+   "hoc-tap"
+  ],
+  "poem": [
+   "Sen tàn cúc lại nở hoa,",
+   "Sầu dài ngày ngắn đông đà sang xuân."
+  ],
+  "startLine": 1795,
+  "endLine": 1796,
+  "literaryContext": "Thúc Sinh nguôi dần nỗi đau khi tưởng Kiều đã mất, thời gian trôi qua.",
+  "literaryMeaning": "Sen tàn thì cúc nở: hết hạ sang thu rồi đông, xuân.",
+  "reflection": {
+   "cuoc-song": "Câu thơ gợi nhắc rằng thời gian đi qua và mỗi mùa có vẻ riêng.",
+   "phat-trien": "Bạn có thể suy ngẫm: điều gì trong bạn đã đổi khác so với năm trước?",
+   "hoc-tap": "Một góc nhìn đáng cân nhắc: chỉ sáu và tám chữ mà tả được cả một vòng năm."
+  },
+  "suggestion": "Ghi một điều bạn đã làm tốt hơn so với một năm trước.",
+  "source": "Bản chép số github.com/duyet/truyenkieu (lấy chữ và số câu); khớp chữ (không xét dấu câu, hoa thường) với 4 bản chép số khác. Chưa đối chiếu với bản in.",
+  "verificationStatus": "doi-chieu-so"
+ },
+ {
+  "id": "kieu-2171",
+  "code": "KK-23",
+  "title": "Chí khí Từ Hải",
+  "categories": [
+   "phat-trien",
+   "cong-viec",
+   "cuoc-song"
+  ],
+  "poem": [
+   "Đội trời đạp đất ở đời,",
+   "Họ Từ tên Hải, vốn người Việt đông.",
+   "Giang hồ quen thú vẫy vùng,",
+   "Gươm đàn nửa gánh, non sông một chèo."
+  ],
+  "startLine": 2171,
+  "endLine": 2174,
+  "literaryContext": "Người kể chuyện giới thiệu Từ Hải khi chàng xuất hiện.",
+  "literaryMeaning": "Từ Hải hiện lên là người phóng khoáng, tự do, mang gươm đàn đi khắp non sông.",
+  "reflection": {
+   "phat-trien": "Câu thơ gợi nhắc về việc dám có hoài bão riêng.",
+   "cong-viec": "Bạn có thể suy ngẫm: điều gì khiến bạn thấy mình được tự chủ trong công việc?",
+   "cuoc-song": "Một góc nhìn đáng cân nhắc: đi nhiều, thử nhiều giúp tầm nhìn rộng hơn."
+  },
+  "suggestion": "Viết ra một mục tiêu bạn thật sự muốn và bước đầu tiên của nó.",
+  "source": "Bản chép số github.com/duyet/truyenkieu (lấy chữ và số câu); khớp chữ (không xét dấu câu, hoa thường) với 4 bản chép số khác. Chưa đối chiếu với bản in.",
+  "verificationStatus": "doi-chieu-so"
+ },
+ {
+  "id": "kieu-2215",
+  "code": "KK-24",
+  "title": "Lên đường",
+  "categories": [
+   "cong-viec",
+   "phat-trien",
+   "hoc-tap"
+  ],
+  "poem": [
+   "Trông vời trời bể mênh mang,",
+   "Thanh gươm, yên ngựa lên đàng thẳng rong."
+  ],
+  "startLine": 2215,
+  "endLine": 2216,
+  "literaryContext": "Sau nửa năm sống bên Kiều, Từ Hải ra đi lập nghiệp.",
+  "literaryMeaning": "Chàng nhìn ra trời biển rộng lớn rồi quyết lên đường.",
+  "reflection": {
+   "cong-viec": "Câu thơ gợi nhắc rằng có ước muốn thì cũng cần lúc bắt tay hành động.",
+   "phat-trien": "Bạn có thể suy ngẫm: vùng quen thuộc nào mình đã sẵn sàng bước ra?",
+   "hoc-tap": "Một góc nhìn đáng cân nhắc: bắt đầu từ một bước nhỏ vẫn là lên đường."
+  },
+  "suggestion": "Làm ngay bước nhỏ nhất của một việc bạn đang trì hoãn.",
+  "source": "Bản chép số github.com/duyet/truyenkieu (lấy chữ và số câu); khớp chữ (không xét dấu câu, hoa thường) với 4 bản chép số khác. Chưa đối chiếu với bản in.",
+  "verificationStatus": "doi-chieu-so"
+ },
+ {
+  "id": "kieu-2429",
+  "code": "KK-25",
+  "title": "Thấy bất bằng chẳng bỏ qua",
+  "categories": [
+   "tinh-ban",
+   "phat-trien",
+   "cuoc-song"
+  ],
+  "poem": [
+   "Anh hùng tiếng đã gọi rằng,",
+   "Giữa đường dẫu thấy bất bằng mà tha!",
+   "Huống chi việc cũng việc nhà,",
+   "Lọ là thâm tạ mới là tri ân."
+  ],
+  "startLine": 2429,
+  "endLine": 2432,
+  "literaryContext": "Từ Hải đáp lời Kiều, nói về chí giúp người khi thấy điều ngang trái.",
+  "literaryMeaning": "Người anh hùng không làm ngơ trước bất công, giúp người không để được trả ơn.",
+  "reflection": {
+   "tinh-ban": "Câu thơ gợi nhắc việc đứng về phía bạn mình khi bạn bị đối xử không công bằng.",
+   "phat-trien": "Bạn có thể suy ngẫm: can đảm cũng có thể là báo cho người lớn đúng lúc.",
+   "cuoc-song": "Một góc nhìn đáng cân nhắc: giúp người bằng cách an toàn và đúng quy định."
+  },
+  "suggestion": "Quan tâm một người đang gặp khó, và nhờ người có trách nhiệm nếu việc nghiêm trọng.",
+  "source": "Bản chép số github.com/duyet/truyenkieu (lấy chữ và số câu); khớp chữ (không xét dấu câu, hoa thường) với 4 bản chép số khác. Chưa đối chiếu với bản in.",
+  "verificationStatus": "doi-chieu-so"
+ },
+ {
+  "id": "kieu-2463",
+  "code": "KK-26",
+  "title": "Cơ đồ tự dựng",
+  "categories": [
+   "cong-viec",
+   "phat-trien",
+   "hoc-tap"
+  ],
+  "poem": [
+   "Một tay gây dựng cơ đồ,",
+   "Bấy lâu bể Sở sông Ngô tung hoành!"
+  ],
+  "startLine": 2463,
+  "endLine": 2464,
+  "literaryContext": "Trước lời chiêu hàng của triều đình, Từ Hải ngẫm về sự nghiệp mình gây dựng.",
+  "literaryMeaning": "Chàng tự hào về cơ nghiệp do chính tay mình làm nên sau nhiều năm vẫy vùng.",
+  "reflection": {
+   "cong-viec": "Câu thơ gợi nhắc giá trị của thành quả tự làm, và cũng nên lắng nghe nhiều phía khi quyết việc lớn.",
+   "phat-trien": "Bạn có thể suy ngẫm: tự tin khác tự mãn ở chỗ nào?",
+   "hoc-tap": "Một góc nhìn đáng cân nhắc: điều mình tự làm thường nhớ lâu nhất."
+  },
+  "suggestion": "Nhìn lại một việc bạn tự hoàn thành và ghi bài học từ nó.",
+  "source": "Bản chép số github.com/duyet/truyenkieu (lấy chữ và số câu); khớp chữ (không xét dấu câu, hoa thường) với 4 bản chép số khác. Chưa đối chiếu với bản in.",
+  "verificationStatus": "doi-chieu-so"
+ },
+ {
+  "id": "kieu-2689",
+  "code": "KK-27",
+  "title": "Trời chiều người",
+  "categories": [
+   "cuoc-song",
+   "tinh-cam"
+  ],
+  "poem": [
+   "Khi nên trời cũng chiều người,",
+   "Nhẹ nhàng nợ trước đền bồi duyên sau."
+  ],
+  "startLine": 2689,
+  "endLine": 2690,
+  "literaryContext": "Đạo cô Tam Hợp nói với sư Giác Duyên về chặng đường còn lại của Kiều.",
+  "literaryMeaning": "Khi đúng lúc, những nợ cũ được trả nhẹ và duyên lành được bù đắp.",
+  "reflection": {
+   "cuoc-song": "Câu thơ gợi nhắc giữ hy vọng trong khi vẫn tự làm phần việc của mình.",
+   "tinh-cam": "Bạn có thể suy ngẫm về sự kiên nhẫn trong một mối quan hệ."
+  },
+  "suggestion": "Chọn một việc trong tầm tay và làm cho tốt, thay vì chỉ chờ đợi.",
+  "source": "Bản chép số github.com/duyet/truyenkieu (lấy chữ và số câu); khớp chữ (không xét dấu câu, hoa thường) với 4 bản chép số khác. Chưa đối chiếu với bản in.",
+  "verificationStatus": "doi-chieu-so"
+ },
+ {
+  "id": "kieu-3117",
+  "code": "KK-28",
+  "title": "Biết tùy hoàn cảnh",
+  "categories": [
+   "cuoc-song",
+   "tinh-ban",
+   "cong-viec",
+   "gia-dinh"
+  ],
+  "poem": [
+   "Có khi biến có khi thường,",
+   "Có quyền nào phải một đường chấp kinh."
+  ],
+  "startLine": 3117,
+  "endLine": 3118,
+  "literaryContext": "Ngày đoàn tụ, Kim Trọng thuyết phục Kiều rằng không nên xét nàng theo một khuôn cứng nhắc.",
+  "literaryMeaning": "Đời có lúc bình thường, có lúc biến cố; không thể chỉ giữ một lối xét đoán.",
+  "reflection": {
+   "cuoc-song": "Câu thơ gợi nhắc hãy xem xét hoàn cảnh trước khi phán xét.",
+   "tinh-ban": "Bạn có thể suy ngẫm: mình có đang đánh giá bạn bè quá vội?",
+   "cong-viec": "Một góc nhìn đáng cân nhắc: kế hoạch cần linh hoạt khi tình hình đổi.",
+   "gia-dinh": "Câu thơ gợi nhắc sự bao dung giữa những người trong nhà."
+  },
+  "suggestion": "Trước khi kết luận về ai đó, hỏi họ một câu để hiểu hoàn cảnh.",
+  "source": "Bản chép số github.com/duyet/truyenkieu (lấy chữ và số câu); khớp chữ (không xét dấu câu, hoa thường) với 4 bản chép số khác. Chưa đối chiếu với bản in.",
+  "verificationStatus": "doi-chieu-so"
+ },
+ {
+  "id": "kieu-3123",
+  "code": "KK-29",
+  "title": "Hoa lại tươi",
+  "categories": [
+   "phat-trien",
+   "cuoc-song",
+   "hoc-tap"
+  ],
+  "poem": [
+   "Hoa tàn mà lại thêm tươi,",
+   "Trăng tàn mà lại hơn mười rằm xưa."
+  ],
+  "startLine": 3123,
+  "endLine": 3124,
+  "literaryContext": "Lúc đoàn viên, Kim Trọng nói rằng sau bao gian truân Kiều vẫn đẹp và đáng quý.",
+  "literaryMeaning": "Hoa tàn lại tươi, trăng khuyết lại sáng hơn xưa.",
+  "reflection": {
+   "phat-trien": "Câu thơ gợi nhắc rằng con người có thể hồi phục và đẹp theo cách mới.",
+   "cuoc-song": "Bạn có thể suy ngẫm về một lần mình đã vượt qua và đứng dậy.",
+   "hoc-tap": "Một góc nhìn đáng cân nhắc: một kết quả chưa tốt không định nghĩa cả chặng đường."
+  },
+  "suggestion": "Thử lại một việc từng chưa thành, với một cách làm khác.",
+  "source": "Bản chép số github.com/duyet/truyenkieu (lấy chữ và số câu); khớp chữ (không xét dấu câu, hoa thường) với 4 bản chép số khác. Chưa đối chiếu với bản in.",
+  "verificationStatus": "doi-chieu-so"
+ },
+ {
+  "id": "kieu-3177",
+  "code": "KK-30",
+  "title": "Lại họp một nhà",
+  "categories": [
+   "gia-dinh",
+   "tinh-cam",
+   "tinh-ban"
+  ],
+  "poem": [
+   "Ai ngờ lại họp một nhà,",
+   "Lọ là chăn gối mới ra sắt cầm!"
+  ],
+  "startLine": 3177,
+  "endLine": 3178,
+  "literaryContext": "Kim Trọng bày tỏ rằng đoàn tụ được đã là quý hơn mọi điều.",
+  "literaryMeaning": "Sau bao tìm kiếm, được sống chung một nhà là đủ, không đòi hỏi hơn.",
+  "reflection": {
+   "gia-dinh": "Câu thơ gợi nhắc rằng được ở cạnh nhau đã là điều đáng quý.",
+   "tinh-cam": "Bạn có thể suy ngẫm: tình cảm có nhiều dạng, không chỉ một kiểu gắn bó.",
+   "tinh-ban": "Một góc nhìn đáng cân nhắc: tìm lại một người bạn cũ cũng là niềm vui lớn."
+  },
+  "suggestion": "Nói một lời cảm ơn với người đang ở bên bạn.",
+  "source": "Bản chép số github.com/duyet/truyenkieu (lấy chữ và số câu); khớp chữ (không xét dấu câu, hoa thường) với 4 bản chép số khác. Chưa đối chiếu với bản in.",
+  "verificationStatus": "doi-chieu-so"
+ },
+ {
+  "id": "kieu-3183",
+  "code": "KK-31",
+  "title": "Tri âm thật sự",
+  "categories": [
+   "tinh-ban",
+   "tinh-cam",
+   "gia-dinh"
+  ],
+  "poem": [
+   "Mấy lời tâm phúc ruột rà,",
+   "Tương tri dường ấy mới là tương tri!"
+  ],
+  "startLine": 3183,
+  "endLine": 3184,
+  "literaryContext": "Kiều cảm ơn Kim Trọng vì đã hiểu và trân trọng nàng.",
+  "literaryMeaning": "Những lời thật lòng cho thấy hiểu nhau như vậy mới là tri âm.",
+  "reflection": {
+   "tinh-ban": "Câu thơ gợi nhắc rằng bạn tốt là người hiểu và tôn trọng ranh giới của ta.",
+   "tinh-cam": "Bạn có thể suy ngẫm: thấu hiểu quan trọng thế nào với bạn?",
+   "gia-dinh": "Một góc nhìn đáng cân nhắc: người nhà cũng cần được lắng nghe như tri kỷ."
+  },
+  "suggestion": "Lắng nghe một người trong năm phút mà không ngắt lời.",
+  "source": "Bản chép số github.com/duyet/truyenkieu (lấy chữ và số câu); khớp chữ (không xét dấu câu, hoa thường) với 4 bản chép số khác. Chưa đối chiếu với bản in.",
+  "verificationStatus": "doi-chieu-so"
+ },
+ {
+  "id": "kieu-3241",
+  "code": "KK-32",
+  "title": "Phong trần và thanh cao",
+  "categories": [
+   "cuoc-song",
+   "cong-viec"
+  ],
+  "poem": [
+   "Ngẫm hay muôn sự tại trời,",
+   "Trời kia đã bắt làm người có thân.",
+   "Bắt phong trần phải phong trần,",
+   "Cho thanh cao mới được phần thanh cao."
+  ],
+  "startLine": 3241,
+  "endLine": 3244,
+  "literaryContext": "Đoạn kết: người kể chuyện chiêm nghiệm về số phận con người.",
+  "literaryMeaning": "Theo quan niệm trong truyện, đời người có lúc gian truân, có lúc thảnh thơi.",
+  "reflection": {
+   "cuoc-song": "Câu thơ phản ánh quan niệm xưa về số mệnh. Bạn có thể suy ngẫm điều gì nằm trong tầm tay mình.",
+   "cong-viec": "Một góc nhìn đáng cân nhắc: giai đoạn vất vả cũng là lúc tích lũy, nhưng đừng quên nghỉ."
+  },
+  "suggestion": "Chia một trang giấy: điều mình thay đổi được và điều chưa thể; chọn một việc ở cột đầu.",
+  "source": "Bản chép số github.com/duyet/truyenkieu (lấy chữ và số câu); khớp chữ (không xét dấu câu, hoa thường) với 3 bản chép số khác. Chưa đối chiếu với bản in.",
+  "verificationStatus": "doi-chieu-so"
+ },
+ {
+  "id": "kieu-3245",
+  "code": "KK-33",
+  "title": "Tài và mệnh",
+  "categories": [
+   "phat-trien",
+   "hoc-tap"
+  ],
+  "poem": [
+   "Có đâu thiên vị người nào,",
+   "Chữ tài chữ mệnh dồi dào cả hai,"
+  ],
+  "startLine": 3245,
+  "endLine": 3246,
+  "literaryContext": "Đoạn kết nhắc lại chủ đề tài và mệnh đã nêu từ đầu truyện.",
+  "literaryMeaning": "Không ai được trời ưu ái trọn vẹn cả tài lẫn mệnh.",
+  "reflection": {
+   "phat-trien": "Câu thơ gợi nhắc rằng ai cũng có điểm mạnh và điều còn thiếu.",
+   "hoc-tap": "Bạn có thể suy ngẫm: so sánh mình với người khác giúp hay làm mình nản?"
+  },
+  "suggestion": "Ghi một điểm mạnh của bạn và một điều bạn muốn rèn thêm.",
+  "source": "Bản chép số github.com/duyet/truyenkieu (lấy chữ và số câu); khớp chữ (không xét dấu câu, hoa thường) với 4 bản chép số khác. Chưa đối chiếu với bản in.",
+  "verificationStatus": "doi-chieu-so"
+ },
+ {
+  "id": "kieu-3247",
+  "code": "KK-34",
+  "title": "Đừng cậy tài",
+  "categories": [
+   "hoc-tap",
+   "cong-viec",
+   "phat-trien"
+  ],
+  "poem": [
+   "Có tài mà cậy chi tài,",
+   "Chữ tài liền với chữ tai một vần."
+  ],
+  "startLine": 3247,
+  "endLine": 3248,
+  "literaryContext": "Lời răn ở đoạn kết.",
+  "literaryMeaning": "Có tài cũng không nên ỷ vào tài; chữ tài và chữ tai đi gần nhau.",
+  "reflection": {
+   "hoc-tap": "Câu thơ gợi nhắc giữ sự khiêm tốn: học giỏi vẫn cần ôn luyện.",
+   "cong-viec": "Bạn có thể suy ngẫm về việc kết hợp năng lực với cẩn trọng.",
+   "phat-trien": "Một góc nhìn đáng cân nhắc: khiêm nhường giúp ta còn chỗ để học."
+  },
+  "suggestion": "Hỏi một người góp ý thẳng thắn về việc bạn tự tin nhất.",
+  "source": "Bản chép số github.com/duyet/truyenkieu (lấy chữ và số câu); khớp chữ (không xét dấu câu, hoa thường) với 4 bản chép số khác. Chưa đối chiếu với bản in.",
+  "verificationStatus": "doi-chieu-so"
+ },
+ {
+  "id": "kieu-3249",
+  "code": "KK-35",
+  "title": "Nhận phần trách nhiệm",
+  "categories": [
+   "cong-viec",
+   "phat-trien",
+   "hoc-tap"
+  ],
+  "poem": [
+   "Đã mang lấy nghiệp vào thân,",
+   "Cũng đừng trách lẫn trời gần trời xa."
+  ],
+  "startLine": 3249,
+  "endLine": 3250,
+  "literaryContext": "Lời khuyên ở đoạn kết, mang quan niệm nghiệp báo.",
+  "literaryMeaning": "Đã ở trong hoàn cảnh của mình thì không nên chỉ oán trách trời đất.",
+  "reflection": {
+   "cong-viec": "Bạn có thể suy ngẫm: phần nào trong việc này là trách nhiệm của mình?",
+   "phat-trien": "Câu thơ gợi nhắc thay lời than bằng một hành động. Điều này không có nghĩa là bạn có lỗi vì mọi chuyện đã xảy đến.",
+   "hoc-tap": "Một góc nhìn đáng cân nhắc: xem lại cách học trước khi trách đề khó."
+  },
+  "suggestion": "Chọn một việc bạn có thể làm khác đi trong lần sau.",
+  "source": "Bản chép số github.com/duyet/truyenkieu (lấy chữ và số câu); khớp chữ (không xét dấu câu, hoa thường) với 4 bản chép số khác. Chưa đối chiếu với bản in.",
+  "verificationStatus": "doi-chieu-so"
+ },
+ {
+  "id": "kieu-3251",
+  "code": "KK-36",
+  "title": "Chữ tâm",
+  "categories": [
+   "phat-trien",
+   "tinh-ban",
+   "gia-dinh",
+   "cong-viec",
+   "hoc-tap"
+  ],
+  "poem": [
+   "Thiện căn ở tại lòng ta,",
+   "Chữ tâm kia mới bằng ba chữ tài."
+  ],
+  "startLine": 3251,
+  "endLine": 3252,
+  "literaryContext": "Lời kết nổi tiếng của Truyện Kiều.",
+  "literaryMeaning": "Tấm lòng lương thiện được coi trọng hơn tài năng.",
+  "reflection": {
+   "phat-trien": "Câu thơ gợi nhắc bồi đắp lòng tốt song song với kỹ năng.",
+   "tinh-ban": "Bạn có thể suy ngẫm: điều gì khiến bạn tin một người?",
+   "gia-dinh": "Một góc nhìn đáng cân nhắc: sự tử tế trong nhà là bài học đầu tiên.",
+   "cong-viec": "Câu thơ gợi nhắc làm việc trung thực quan trọng như làm việc giỏi.",
+   "hoc-tap": "Bạn có thể suy ngẫm: giúp bạn hiểu bài cũng là một cách học."
+  },
+  "suggestion": "Làm một việc tốt nhỏ mà không cần ai biết.",
+  "source": "Bản chép số github.com/duyet/truyenkieu (lấy chữ và số câu); khớp chữ (không xét dấu câu, hoa thường) với 4 bản chép số khác. Chưa đối chiếu với bản in.",
+  "verificationStatus": "doi-chieu-so"
+ },
+ {
+  "id": "kieu-3253",
+  "code": "KK-37",
+  "title": "Lời quê khiêm nhường",
+  "categories": [
+   "hoc-tap",
+   "cuoc-song",
+   "cong-viec"
+  ],
+  "poem": [
+   "Lời quê chắp nhặt dông dài,",
+   "Mua vui cũng được một vài trống canh."
+  ],
+  "startLine": 3253,
+  "endLine": 3254,
+  "literaryContext": "Hai câu cuối cùng của tác phẩm.",
+  "literaryMeaning": "Tác giả khiêm tốn gọi tác phẩm là lời mộc mạc góp nhặt, mong giúp người đọc vui trong đêm dài.",
+  "reflection": {
+   "hoc-tap": "Câu thơ gợi nhắc sự khiêm tốn khi giới thiệu thành quả của mình.",
+   "cuoc-song": "Bạn có thể suy ngẫm: đôi khi mang lại chút vui cho người khác đã là đủ.",
+   "cong-viec": "Một góc nhìn đáng cân nhắc: hoàn thành và chia sẻ quan trọng hơn chờ cho thật hoàn hảo."
+  },
+  "suggestion": "Chia sẻ một điều bạn làm được, dù còn đơn sơ.",
+  "source": "Bản chép số github.com/duyet/truyenkieu (lấy chữ và số câu); khớp chữ (không xét dấu câu, hoa thường) với 4 bản chép số khác. Chưa đối chiếu với bản in.",
+  "verificationStatus": "doi-chieu-so"
+ }
+]
